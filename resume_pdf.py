@@ -188,14 +188,14 @@ def build_resume_pdf(data: dict[str, Any]) -> BytesIO:
     ))
 
     skill_groups = [
-        ("Lenguajes", "TypeScript, JavaScript, Python, PHP, SQL"),
+        ("Programming languages", "TypeScript, JavaScript, Python, PHP, SQL"),
         ("Frontend", "Angular, Next.js, React, HTML5, CSS3, Bootstrap, Tailwind CSS"),
-        ("Backend y APIs", "NestJS, Node.js, Flask, REST APIs, Drizzle ORM, TypeORM"),
-        ("Bases de Datos y Almacenamiento", "PostgreSQL, MySQL, SQLite, SQL Server, MongoDB, DynamoDB."),
-        ("Cloud, DevOps y Despliegue", "AWS (Lambda, S3), Docker, Git, GitHub, Vercel, Render."),
-        ("Testing y Calidad de Código", "Jest, Karma, Jasmine, Postman, SonarQube"),
-        ("Depuración y Monitoreo", "Chrome DevTools, Angular DevTools, VS Code Debugger, NestJS Logger, Interceptores y Exception Filters, Werkzeug Debugger (Flask), Logs de PHP y servidor."),
-        ("Diseño y Herramientas de IA", "Figma | Asistentes de código: GitHub Copilot, VS Code con IA, Gemini, ChatGPT, Firebase Studio | Prototipado rápido: V0, Lovable, FlutterFlow, Base44, Readdy."),
+        ("Backend and APIs", "NestJS, Node.js, Flask, REST APIs, Drizzle ORM, TypeORM"),
+        ("Databases and Storage", "PostgreSQL, MySQL, SQLite, SQL Server, MongoDB, DynamoDB."),
+        ("Cloud, DevOps, and Deployment", "AWS (Lambda, S3), Docker, Git, GitHub, Vercel, Render."),
+        ("Testing and Code Quality", "Jest, Karma, Jasmine, Postman, SonarQube"),
+        ("Debugging and Monitoring", "Chrome DevTools, Angular DevTools, VS Code Debugger, NestJS Logger, Interceptores y Exception Filters, Werkzeug Debugger (Flask), Logs de PHP y servidor."),
+        ("AI Design and Tools", "Figma | Asistentes de código: GitHub Copilot, VS Code con IA, Gemini, ChatGPT, Firebase Studio | Prototipado rápido: V0, Lovable, FlutterFlow, Base44, Readdy."),
     ]
     story.append(Paragraph("TECHNICAL TOOLKIT", styles["section"]))
     skill_rows = []
