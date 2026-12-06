@@ -57,4 +57,4 @@ pytest
 
 ## Production
 
-[Run with a WSGI server, for example:](https://katherine-cv.onrender.com/)
+https://katherine-cv.onrender.com/ 
