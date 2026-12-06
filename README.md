@@ -1,6 +1,6 @@
 # Katherine Gutierrez - Resume Portfolio
 
-A responsive Flask portfolio and professional resume website. The interface follows the visitor's operating-system/browser color preference by default and includes a manual light/dark switch.
+A responsive resume and portfolio website developed using Python, Flask, and Bootstrap, and deployed on Render ([https://katherine-cv.onrender.com/](https://katherine-cv.onrender.com/)); it is designed to showcase full-stack experience, technical skills, and educational background, and includes an option for direct CV download. 
 
 ## Project structure
 
