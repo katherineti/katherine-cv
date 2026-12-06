@@ -2,6 +2,9 @@
 
 A responsive resume and portfolio website developed using Python, Flask, and Bootstrap, and deployed on Render ([https://katherine-cv.onrender.com/](https://katherine-cv.onrender.com/)); it is designed to showcase full-stack experience, technical skills, and educational background, and includes an option for direct CV download. 
 
+<img width="1224" height="760" alt="image" src="https://github.com/user-attachments/assets/f428c38a-a0d8-4c2f-b1a7-abf966482a32" />
+
+
 ## Project structure
 
 ```text
