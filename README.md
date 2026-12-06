@@ -57,8 +57,4 @@ pytest
 
 ## Production
 
-Run with a WSGI server, for example:
-
-```bash
-gunicorn app:app
-```
+[Run with a WSGI server, for example:](https://katherine-cv.onrender.com/)
