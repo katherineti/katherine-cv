@@ -62,5 +62,3 @@ Run with a WSGI server, for example:
 ```bash
 gunicorn app:app
 ```
-
-Do not enable Flask debug mode in production.
