@@ -1,0 +1,198 @@
+{% extends 'base.html' %}
+
+{% block title %}Katherine Gutierrez | Full-Stack Developer{% endblock %}
+
+{% block content %}
+<section class="hero section-shell" id="home" aria-labelledby="hero-title">
+  <div class="hero-copy" data-reveal>
+    <p class="eyebrow"><span class="status-dot"></span> WEB &amp; MOBILE SOFTWARE DEVELOPMENT</p>
+    <h1 id="hero-title">Building digital<br><span>experiences</span> that work.</h1>
+    <p class="hero-description">{{ data.description.short_description }}</p>
+    <div class="hero-actions">
+      <a class="button button-primary" href="{{ url_for('download_resume') }}">
+        <span>Download Resume</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v3h14v-3"></path></svg>
+      </a>
+      <a class="button button-secondary" href="#experience">Explore my work <span aria-hidden="true">↘</span></a>
+    </div>
+    <div class="hero-meta">
+      <div><strong>8</strong><span>Years of experience</span></div>
+      <div><strong>9</strong><span>Professional roles</span></div>
+      <div><strong>2</strong><span>Languages</span></div>
+    </div>
+  </div>
+
+  <div class="hero-visual" data-reveal>
+    <div class="portrait-frame">
+      <div class="portrait-orbit orbit-one"></div>
+      <div class="portrait-orbit orbit-two"></div>
+      <img src="{{ url_for('static', filename='images/' + data.images.profile_picture) }}" alt="Portrait of Katherine Gutierrez" class="portrait">
+      <div class="portrait-caption"><span class="caption-mark">✳</span><span>Code with purpose.<br>Build with care.</span></div>
+    </div>
+    <div class="floating-card"><span class="floating-icon">⌘</span><span>Full-stack<br>development</span></div>
+  </div>
+</section>
+
+<div class="ticker" aria-label="Areas of expertise">
+  <div class="ticker-track"><span>FRONTEND DEVELOPMENT</span><i>✳</i><span>BACKEND SYSTEMS</span><i>✳</i><span>WEB & MOBILE</span><i>✳</i><span>DATABASE DESIGN</span><i>✳</i><span>FRONTEND DEVELOPMENT</span><i>✳</i><span>BACKEND SYSTEMS</span><i>✳</i><span>WEB & MOBILE</span><i>✳</i><span>DATABASE DESIGN</span><i>✳</i></div>
+</div>
+
+<section class="content-section section-shell section-about" id="about" aria-labelledby="about-title" data-reveal>
+  <div class="section-heading">
+    <p class="section-kicker">01 / A LITTLE INTRO</p>
+    <h2 id="about-title">About <span>me</span></h2>
+  </div>
+  <div class="about-layout">
+    <p class="about-lead">I turn complex requirements into reliable, thoughtful software.</p>
+    <div class="about-body">
+      <p>{{ data.description.long_description }}</p>
+      <a class="text-link" href="mailto:{{ data.contact.email }}">Let's build something meaningful <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="content-section experience-section" id="experience" aria-labelledby="experience-title">
+  <div class="section-shell">
+    <div class="section-heading" data-reveal>
+      <p class="section-kicker">02 / WHERE I HAVE MADE A PROFESSIONAL IMPACT</p>
+      <h2 id="experience-title">Work <span>experience</span></h2>
+      <p class="section-intro">A selection of roles and projects across web, mobile, and backend development.</p>
+    </div>
+
+    <div class="experience-list">
+      {% for job in data.work_experiencie.values() %}
+      <article class="experience-card" data-reveal>
+        <div class="experience-index">{{ '%02d'|format(loop.index) }}</div>
+        <div class="experience-main">
+          <div class="experience-topline">
+            <div>
+              <h3>{{ job.company }}</h3>
+              <p class="job-title">{{ job.job_position }}</p>
+            </div>
+            <span class="date-pill">{{ job.time_period }}</span>
+          </div>
+          <ul class="achievement-list">
+            {% for item in job.description %}
+            <li>{{ item|urlize(target='_blank', rel='noopener noreferrer') }}</li>
+            {% endfor %}
+          </ul>
+          {% if job.contact %}
+          <p class="company-contact"><span>Company / project contact</span> {{ job.contact|english_copy|urlize(target='_blank', rel='noopener noreferrer') }}</p>
+          {% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+ <section class="content-section section-shell" id="toolkit" aria-labelledby="toolkit-title" data-reveal>
+  <div class="section-heading">
+    <p class="section-kicker">03 / MY EVERYDAY TOOLS</p>
+    <h2 id="toolkit-title">Technical <span>toolkit</span></h2>
+    <p class="section-intro">Technologies used throughout my professional experience.</p>
+  </div>
+  <div class="toolkit-grid">
+    <article class="toolkit-card"><div class="toolkit-number">01</div><h3>Frontend</h3><p>{{ data["toolkit"]["frontend"] | join(" · ") }}</p></article>
+    <article class="toolkit-card"><div class="toolkit-number">02</div><h3>Backend</h3><p>{{ data["toolkit"]["backend"] | join(" · ") }}</p></article>
+    <article class="toolkit-card"><div class="toolkit-number">03</div><h3>Data & architecture</h3><p>{{ data["toolkit"]["data_and_architecture"] | join(" · ") }}</p></article>
+    <article class="toolkit-card"><div class="toolkit-number">04</div><h3>Tools & platforms</h3><p>{{ data["toolkit"]["tools_and_platforms"] | join(" · ") }}</p></article>
+  </div>
+</section> 
+
+<section class="content-section education-section" id="education" aria-labelledby="education-title">
+  <div class="section-shell">
+    <div class="section-heading" data-reveal>
+      <p class="section-kicker">04 / LEARNING JOURNEY</p>
+      <h2 id="education-title">Education & <span>languages</span></h2>
+    </div>
+    <div class="education-layout">
+      <div class="education-list">
+        {% for study in data.education.studies %}
+        <article class="education-card" data-reveal>
+          <span class="education-period">{{ study.period }}</span>
+          <h3>{{ study.major }}</h3>
+          <p>{{ study.university }}</p>
+          <div class="education-meta"><span>{{ study.level }}</span><span class="status-label">{{ study.status }}</span></div>
+        </article>
+        {% endfor %}
+      </div>
+      <aside class="language-card" data-reveal>
+        <p class="section-kicker">COMMUNICATION</p>
+        <h3>Languages</h3>
+        {% for language, level in data.education.languages.items() %}
+        <div class="language-row"><span>{{ language }}</span><strong>{{ level }}</strong></div>
+        {% endfor %}
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="contact-section section-shell" id="contact" aria-labelledby="contact-title" data-reveal>
+  <div class="contact-content">
+    <p class="section-kicker">05 / HAVE A PROJECT IN MIND?</p>
+    <h2 id="contact-title">Let's make<br><span>it happen.</span></h2>
+    <p>I'm always interested in meaningful projects, thoughtful teams, and new challenges.</p>
+    <a class="button button-light" href="mailto:{{ data.contact.email }}">Get in touch <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="contact-details" aria-label="Contact links">
+    <div class="contact-item">
+      <span class="contact-label">EMAIL</span>
+      <a class="contact-link" href="https://mail.google.com/mail/?view=cm&fs=1&to={{ data['contact']['email'] | urlencode }}&su={{ 'Hello Katherine! Inquiry from your portfolio' | urlencode }}&body={{ 'Hi Katherine, I saw your portfolio and would like to get in touch.' | urlencode }}"
+        target="_blank"
+        rel="noopener noreferrer" 
+         aria-label="Send an email to {{ data.contact.email }}">
+        <span class="contact-link-copy">
+          <strong>{{ data.contact.email }}</strong>
+          <small>Opens your email application</small>
+        </span>
+        <span class="contact-link-action" aria-hidden="true">↗</span>
+      </a>
+    </div>
+    <div class="contact-item">
+      <span class="contact-label">WHATSAPP</span>
+      <a class="contact-link" 
+         href="https://wa.me/584122284017?text=Hello%2C%20Katherine%21%20I%E2%80%99ve%20seen%20your%20resume%20and%20would%20like%20to%20talk%20about%20a%20potential%20project%20or%20opportunity."
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="Open a WhatsApp conversation with Katherine">
+        <span class="contact-link-copy">
+          <strong>{{ data.contact.phone }}</strong>
+          <small>Opens WhatsApp with a pre-filled message</small>
+        </span>
+        <span class="contact-link-action" aria-hidden="true">↗</span>
+      </a>
+    </div>
+    <div class="contact-item">
+      <span class="contact-label">GITHUB · CODE REPOSITORIES</span>
+      <a class="contact-link" href="https://github.com/katherineti"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="Open Katherine's GitHub profile and project repositories">
+        <span class="contact-link-copy">
+          <strong>View my GitHub profile</strong>
+          <small>github.com/katherineti · Projects and source code</small>
+        </span>
+        <span class="contact-link-action" aria-hidden="true">↗</span>
+      </a>
+    </div>
+    <div class="contact-item">
+      <span class="contact-label">LINKEDIN · PROFESSIONAL PORTFOLIO</span>
+      <a class="contact-link" href="https://www.linkedin.com/in/katherine-guti%C3%A9rrez-891048153/"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="Open Katherine's LinkedIn profile to view professional experience and projects">
+        <span class="contact-link-copy">
+          <strong>View my LinkedIn profile</strong>
+          <small>Professional experience, projects, and career updates</small>
+        </span>
+        <span class="contact-link-action" aria-hidden="true">↗</span>
+      </a>
+    </div>
+    <div class="contact-item contact-note">
+      <span class="contact-label">COLLABORATION</span>
+      <p>Remote teamwork</p>
+    </div>
+  </div>
+</section>
+{% endblock %}
