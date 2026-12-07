@@ -6,8 +6,8 @@ data_dict = {
         "phone": "+58 412-228-40-17"
     },
     "description": {
-        "short_description": "Full-stack developer (Associate Degree in Computer Science) with expertise in TypeScript, Angular, Nest.js, and SQL/NoSQL; also focused on Python and Flask for web applications and processes.",
-        "long_description": "Full-stack developer with over 6 years of experience, specializing in the Angular, Nest.js, and PostgreSQL stack. I also possess knowledge of Python and Flask—gained through both formal education and independent practice at a basic-to-intermediate level—and am ready to apply these skills to real-world projects. My background includes developing microservices with NestJS, scalable architectures, and web/mobile solutions for international companies, characterized by technical efficiency, rapid adaptability, and a strong commitment to remote teamwork."    
+        "short_description": "Full-stack developer (Associate Degree in Computer Science) with expertise in TypeScript, Angular, NestJS, and SQL/NoSQL; also focused on Python and Flask for web applications and processes.",
+        "long_description": "Full-stack developer with 8 years of experience in the IT sector. I specialize in a technology stack consisting of Angular, NestJS, and PostgreSQL. I also possess intermediate-level knowledge of Python and Flask—gained through both formal education and independent practice—and am prepared to apply these skills to real-world projects. My professional background includes developing microservices with NestJS, building scalable architectures, and creating web and mobile solutions for international companies. I am recognized for my technical efficiency, rapid adaptability, and a strong commitment to teamwork, whether in remote or in-person environments."    
     },
 
     "work_experiencie": {
@@ -16,9 +16,9 @@ data_dict = {
             "job_position": "Consultant (on a professional fee basis) and Intern (Internships I, II)",
             "time_period": "September 2024 – December 2025",
             "description": [
-                "Development of a Karate ranking system using Next.js, TypeScript, Tailwind CSS, Nest.js, and PostgreSQL. https://app-karate.vercel.app/",
-                "Development of an inventory management system for medical supplies at CIIP, using the following technologies: Angular v19.2, Angular Material v19.2, Nest.js v10, Drizzle ORM, and PostgreSQL. https://github.com/katherineti/app-servicio-medico.",
-                "Development of a REST API for employees using Nest.js, Drizzle ORM, and PostgreSQL.",
+                "Development of a Karate ranking system using Next.js, TypeScript, Tailwind CSS, NestJS, and PostgreSQL. https://app-karate.vercel.app/",
+                "Development of an inventory management system for medical supplies at CIIP, using the following technologies: Angular v19.2, Angular Material v19.2, NestJS v10, Drizzle ORM, and PostgreSQL. https://github.com/katherineti/app-servicio-medico.",
+                "Development of a REST API for employees using NestJS, Drizzle ORM, and PostgreSQL.",
             ],
             "contact": "Website: https://ciip.gob.ve/. Email: inversiones@ciipve.com"
         },
@@ -27,7 +27,7 @@ data_dict = {
             "job_position": "Full-stack web developer",
             "time_period": "September 2024 – February 2025",
             "description": [
-                "Development of a web system using Angular v14, Angular Material v14, Nest.js v10.4, TypeORM v0.3, JwtService, bcrypt, and moment; databases: PostgreSQL and Amazon DynamoDB. Microservices: Hexagonal architecture, AWS Lambda. Tools used: SonarQube, Jira, GitHub, Slack, Google Meet. https://cliente.app.fliiper.com",
+                "Development of a web system using Angular v14, Angular Material v14, NestJS v10.4, TypeORM v0.3, JwtService, bcrypt, and moment; databases: PostgreSQL and Amazon DynamoDB. Microservices: Hexagonal architecture, AWS Lambda. Tools used: SonarQube, Jira, GitHub, Slack, Google Meet. https://cliente.app.fliiper.com",
                 "Creation of the Fliiper website using WordPress and Divi: https://justiciainmobiliaria.cl/",
             ],
             "contact": "Interside Holding on LinkedIn: https://www.linkedin.com/company/intersideholding/. Sitio web (visible solo en chile): https://www.interside.cl/"
@@ -52,7 +52,7 @@ data_dict = {
             "description": [
                 "Development of responsive web applications using the Angular framework for clients in Chile and Spain.",
                 "REST API development using Node.js.",
-                "REST API development using Nest.js and SQL Server.",
+                "REST API development using NestJS and SQL Server.",
                 "Data modeling using MySQL",
             ],
             "contact": "Email: info@hispanossoluciones.com"
@@ -129,7 +129,7 @@ data_dict = {
             "jQuery",
         ],
         "backend": [
-            "Nest.js",
+            "NestJS",
             "Node.js",
             "Express",
             "Python",
@@ -139,6 +139,7 @@ data_dict = {
         ],
         "data_and_architecture": [
             "PostgreSQL",
+            "PL/PgSQL",
             "MySQL",
             "MariaDB",
             "SQL Server",
@@ -154,18 +155,23 @@ data_dict = {
         "tools_and_platforms": [
             "Git",
             "GitHub",
+            "Azure DevOps",
             "AWS Lambda",
-            "WordPress",
+            "AWS S3",
             "Vercel",
             "Render",
             "VS Code",
-            "Figma",
-            "Jira",
-            "Asana",
-            "Azure DevOps",
+            "Postman",
+            "Swagger UI",
             "SonarQube",
             "Bugzilla",
-            "Android Studio",
+            "Jira",
+            "Notion",
+            "Figma",
+            "WordPress",
+            "Gemini",
+            "ChatGPT",
+            "Firebase Studio",
             "Slack",
             "Google Meet",
             "Zoom Workplace",

@@ -188,14 +188,17 @@ def build_resume_pdf(data: dict[str, Any]) -> BytesIO:
     ))
 
     skill_groups = [
+        ("Project Management", "Jira, Notion, Trello, Asana"),
         ("Programming languages", "TypeScript, JavaScript, Python, PHP, SQL"),
         ("Frontend", "Angular, Next.js, React, HTML5, CSS3, Bootstrap, Tailwind CSS"),
-        ("Backend and APIs", "NestJS, Node.js, Flask, REST APIs, Drizzle ORM, TypeORM"),
-        ("Databases and Storage", "PostgreSQL, MySQL, SQLite, SQL Server, MongoDB, DynamoDB."),
-        ("Cloud, DevOps, and Deployment", "AWS (Lambda, S3), Docker, Git, GitHub, Vercel, Render."),
-        ("Testing and Code Quality", "Jest, Karma, Jasmine, Postman, SonarQube"),
-        ("Debugging and Monitoring", "Chrome DevTools, Angular DevTools, VS Code Debugger, NestJS Logger, Interceptores y Exception Filters, Werkzeug Debugger (Flask), Logs de PHP y servidor."),
-        ("AI Design and Tools", "Figma | Asistentes de código: GitHub Copilot, VS Code con IA, Gemini, ChatGPT, Firebase Studio | Prototipado rápido: V0, Lovable, FlutterFlow, Base44, Readdy."),
+        ("Backend and APIs", "NestJS, Node.js, Express, Flask, REST APIs, TypeORM, Drizzle ORM, SQLAlchemy"),
+        ("Databases and Storage", "PostgreSQL, PL/PgSQL, MySQL, SQLite, SQL Server, MongoDB, Amazon DynamoDB."),
+        ("Cloud, DevOps, and Deployment", "Azure DevOps, AWS (Lambda, S3), Docker, Git, GitHub, Vercel, Render."),
+        ("Testing and Code Quality", "Jest, Karma, Jasmine, Postman, Swagger UI, SonarQube"),
+        ("Debugging and Monitoring", "Chrome DevTools, Angular DevTools, VS Code Debugger, NestJS Logger, Interceptores NestJS/Angular y Exception Filters, Werkzeug Debugger (Flask), Logs de PHP y servidor."),
+        ("AI-assisted development", "GitHub Copilot, VS Code con IA, Gemini, ChatGPT, Firebase Studio, V0 by Vercel, Lovable, FlutterFlow, Base44, Readdy."),
+        ("CMS / Ecommerce", "Wordpress"),
+        ("Design", "Figma"),
     ]
     story.append(Paragraph("TECHNICAL TOOLKIT", styles["section"]))
     skill_rows = []

@@ -818,19 +818,14 @@ margin: 0;
   color: var(--ink);
 }
 
-/* Botón Contact del navbar en verde solo cuando el tema claro está activo */
-:root[data-theme="light"] .site-header .nav-links .nav-contact {
-  background: #0c7682;
-  border-color: #0c7682;
-  color: #ffffff;
+.about-body .text-justify-custom {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto; /* Optional: helps avoid big word gaps on narrow screens */
 }
 
-:root[data-theme="light"] .site-header .nav-links .nav-contact span {
-  color: #ffffff;
-}
-
-:root[data-theme="light"] .site-header .nav-links .nav-contact:hover {
-  background: #09646f;
-  border-color: #09646f;
-  color: #ffffff;
+@media (min-width: 768px) {
+  .about-body{
+    margin-top: -20%;
+  }
 }
