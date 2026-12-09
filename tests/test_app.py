@@ -1,5 +1,6 @@
 """Smoke tests for portfolio routes and PDF generation."""
 import re
+
 from app import app
 
 
