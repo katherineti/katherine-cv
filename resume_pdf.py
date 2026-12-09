@@ -279,7 +279,7 @@ def build_resume_pdf(data: dict[str, Any]) -> BytesIO:
         ),
         (
             "Cloud, DevOps, and Deployment",
-            "Azure DevOps, AWS (Lambda, S3), Docker, Git, GitHub, Vercel, Render.",
+            "Azure DevOps, AWS (Lambda, S3), Docker, Git, GitHub, CI/CD (GitHub Actions), Vercel, Render.",
         ),
         (
             "Testing and Code Quality",

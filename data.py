@@ -154,6 +154,7 @@ data_dict = {
         "tools_and_platforms": [
             "Git",
             "GitHub",
+            "CI/CD (GitHub Actions)",
             "Azure DevOps",
             "AWS Lambda",
             "AWS S3",
