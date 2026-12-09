@@ -49,8 +49,14 @@ def create_app() -> Flask:
         pdf_buffer = build_resume_pdf(data_dict)
         pdf_buffer.seek(0)
         full_name = f"{data_dict['first_name']} {data_dict['last_name']}"
-        ascii_name = unicodedata.normalize("NFKD", full_name).encode("ascii", "ignore").decode("ascii")
-        filename = f"resume-{re.sub(r'[^a-z0-9]+', '-', ascii_name.lower()).strip('-')}.pdf"
+        ascii_name = (
+            unicodedata.normalize("NFKD", full_name)
+            .encode("ascii", "ignore")
+            .decode("ascii")
+        )
+        filename = (
+            f"resume-{re.sub(r'[^a-z0-9]+', '-', ascii_name.lower()).strip('-')}.pdf"
+        )
         return send_file(
             pdf_buffer,
             mimetype="application/pdf",

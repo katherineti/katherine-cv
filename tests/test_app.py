@@ -1,4 +1,5 @@
 """Smoke tests for portfolio routes and PDF generation."""
+
 import re
 
 from app import app
@@ -16,6 +17,7 @@ def test_homepage_renders_english_portfolio():
     assert "Work experience" in normalized_text
     assert "Download Resume" in normalized_text
     assert "Katherine" in normalized_text
+
 
 def test_resume_download_returns_pdf_attachment():
     client = app.test_client()

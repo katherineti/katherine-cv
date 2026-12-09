@@ -151,17 +151,35 @@
     </div>
     <div class="contact-item">
       <span class="contact-label">WHATSAPP</span>
-      <a class="contact-link" 
-         href="https://wa.me/584122284017?text=Hello%2C%20Katherine%21%20I%E2%80%99ve%20seen%20your%20resume%20and%20would%20like%20to%20talk%20about%20a%20potential%20project%20or%20opportunity."
-         target="_blank"
-         rel="noopener noreferrer"
-         aria-label="Open a WhatsApp conversation with Katherine">
-        <span class="contact-link-copy">
-          <strong>{{ data.contact.phone }}</strong>
+      <div class="contact-card contact-card--whatsapp">
+        <div class="contact-link-copy">
+          <div class="whatsapp-rows">
+            <a class="whatsapp-row-link"
+               href="https://wa.me/584122284017?text=Hello%2C%20Katherine%21%20I%E2%80%99ve%20seen%20your%20resume%20and%20would%20like%20to%20talk%20about%20a%20potential%20project%20or%20opportunity."
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Open WhatsApp with primary number {{ data.contact.phone[0] }}">
+              <span class="whatsapp-row-text">
+                <strong>{{ data.contact.phone[0] }}</strong>
+                <span class="whatsapp-badge">Primary</span>
+              </span>
+              <span class="contact-link-action" aria-hidden="true">↗</span>
+            </a>
+            <a class="whatsapp-row-link"
+               href="https://wa.me/584145000704?text=Hello%2C%20Katherine%21%20I%E2%80%99ve%20seen%20your%20resume%20and%20would%20like%20to%20talk%20about%20a%20potential%20project%20or%20opportunity."
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Open WhatsApp with alternative number {{ data.contact.phone[1] }}">
+              <span class="whatsapp-row-text">
+                <strong>{{ data.contact.phone[1] }}</strong>
+                <span class="whatsapp-badge">Alt</span>
+              </span>
+              <span class="contact-link-action" aria-hidden="true">↗</span>
+            </a>
+          </div>
           <small>Opens WhatsApp with a pre-filled message</small>
-        </span>
-        <span class="contact-link-action" aria-hidden="true">↗</span>
-      </a>
+        </div>
+      </div>
     </div>
     <div class="contact-item">
       <span class="contact-label">GITHUB · CODE REPOSITORIES</span>

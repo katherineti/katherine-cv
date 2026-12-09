@@ -3,13 +3,12 @@ data_dict = {
     "last_name": "Gutiérrez",
     "contact": {
         "email": "katherineti1609@gmail.com",
-        "phone": "+58 412-228-40-17"
+        "phone": ["+58 412-228-40-17", "+58 414-500-07-04"],
     },
     "description": {
         "short_description": "Full-stack developer (Associate Degree in Computer Science) with expertise in TypeScript, Angular, NestJS, and SQL/NoSQL; also focused on Python and Flask for web applications and processes.",
-        "long_description": "Full-stack developer with 8 years of experience in the IT sector. I specialize in a technology stack consisting of Angular, NestJS, and PostgreSQL. I also possess intermediate-level knowledge of Python and Flask—gained through both formal education and independent practice—and am prepared to apply these skills to real-world projects. My professional background includes developing microservices with NestJS, building scalable architectures, and creating web and mobile solutions for international companies. I am recognized for my technical efficiency, rapid adaptability, and a strong commitment to teamwork, whether in remote or in-person environments."    
+        "long_description": "Full-stack developer with 8 years of experience in the IT sector. I specialize in a technology stack consisting of Angular, NestJS, and PostgreSQL. I also possess intermediate-level knowledge of Python and Flask—gained through both formal education and independent practice—and am prepared to apply these skills to real-world projects. My professional background includes developing microservices with NestJS, building scalable architectures, and creating web and mobile solutions for international companies. I am recognized for my technical efficiency, rapid adaptability, and a strong commitment to teamwork, whether in remote or in-person environments.",
     },
-
     "work_experiencie": {
         "1": {
             "company": "CIIP (International Center for Productive Investment)",
@@ -20,7 +19,7 @@ data_dict = {
                 "Development of an inventory management system for medical supplies at CIIP, using the following technologies: Angular v19.2, Angular Material v19.2, NestJS v10, Drizzle ORM, and PostgreSQL. https://github.com/katherineti/app-servicio-medico.",
                 "Development of a REST API for employees using NestJS, Drizzle ORM, and PostgreSQL.",
             ],
-            "contact": "Website: https://ciip.gob.ve/. Email: inversiones@ciipve.com"
+            "contact": "Website: https://ciip.gob.ve/. Email: inversiones@ciipve.com",
         },
         "2": {
             "company": "Interside Holding in Chile",
@@ -30,7 +29,7 @@ data_dict = {
                 "Development of a web system using Angular v14, Angular Material v14, NestJS v10.4, TypeORM v0.3, JwtService, bcrypt, and moment; databases: PostgreSQL and Amazon DynamoDB. Microservices: Hexagonal architecture, AWS Lambda. Tools used: SonarQube, Jira, GitHub, Slack, Google Meet. https://cliente.app.fliiper.com",
                 "Creation of the Fliiper website using WordPress and Divi: https://justiciainmobiliaria.cl/",
             ],
-            "contact": "Interside Holding on LinkedIn: https://www.linkedin.com/company/intersideholding/. Sitio web (visible solo en chile): https://www.interside.cl/"
+            "contact": "Interside Holding on LinkedIn: https://www.linkedin.com/company/intersideholding/. Sitio web (visible solo en chile): https://www.interside.cl/",
         },
         "3": {
             "company": "PepsiCo in Mexico",
@@ -43,7 +42,7 @@ data_dict = {
                 "Validation of XML logs",
                 "Use of Jira, Azure DevOps, Bugzilla, Zoom Workplace, and Microsoft Teams",
             ],
-            "contact": "PepsiCo website: https://www.pepsicojobs.com/main"
+            "contact": "PepsiCo website: https://www.pepsicojobs.com/main",
         },
         "4": {
             "company": "Adsum, Digevo, and CEMIN Mining Company",
@@ -55,7 +54,7 @@ data_dict = {
                 "REST API development using NestJS and SQL Server.",
                 "Data modeling using MySQL",
             ],
-            "contact": "Email: info@hispanossoluciones.com"
+            "contact": "Email: info@hispanossoluciones.com",
         },
         "5": {
             "company": "Venespaña, Moscobo",
@@ -66,7 +65,7 @@ data_dict = {
                 "Development of a hybrid mobile app for product sales, using Angular, Ionic, Node.js, Express, and a MySQL database.",
                 "Deployment via Capacitor and Android Studio.",
             ],
-            "contact": ""
+            "contact": "",
         },
         "6": {
             "company": "Kamilaweb Innovation C.A.",
@@ -76,7 +75,7 @@ data_dict = {
                 "Development of various software systems or mobile apps using the Angular and Ionic frameworks.",
                 "Quality Assurance (QA) role: verifying company projects to ensure that user requirements are met.",
             ],
-            "contact": ""
+            "contact": "",
         },
         "7": {
             "company": "Digisalud",
@@ -86,9 +85,9 @@ data_dict = {
                 "Development and programming of platforms using PHP, jQuery, Ajax, JSON, Bootstrap, and CSS.",
                 "Analysis and management of databases using MySQL Workbench.",
                 "Implementation of stored procedures.",
-                "SQL functions to enhance functionality and security."
+                "SQL functions to enhance functionality and security.",
             ],
-            "contact": "https://digisalud.org/"
+            "contact": "https://digisalud.org/",
         },
         "8": {
             "company": "Mercury and Plats or Market&Place - Spain",
@@ -97,7 +96,7 @@ data_dict = {
             "description": [
                 "Remote work (home office) to manage, design, program, and maintain the real estate agency's website using PHP, Bootstrap, and WordPress.",
             ],
-            "contact": ""
+            "contact": "",
         },
         "9": {
             "company": "MENPET - PDVSA",
@@ -107,9 +106,9 @@ data_dict = {
                 "Development of an internal application titled S.I.G.R.E (Meeting and Minutes Management System).",
                 "Use of web technologies: the company’s proprietary 'Semilla' framework.",
                 "Bootstrap framework, HTML5, CSS3, PHP5, JavaScript, jQuery, and MVC (software architectural pattern).",
-                "Database management system: PostgreSQL version 9."
+                "Database management system: PostgreSQL version 9.",
             ],
-            "contact": "https://www.minhidrocarburos.gob.ve/entes-adscritos/pdvsa/"
+            "contact": "https://www.minhidrocarburos.gob.ve/entes-adscritos/pdvsa/",
         },
     },
     "toolkit": {
@@ -185,23 +184,17 @@ data_dict = {
                 "university": "Alejandro de Humboldt University (UAH)",
                 "major": "Informatics Engineering",
                 "period": "2022 to 2025",
-                "status": "On hold (10th semester)"
+                "status": "On hold (10th semester)",
             },
-            {   
+            {
                 "level": "Higher University Technician",
                 "university": "University Institute of Marketing (ISUM)",
                 "major": "Higher University Technician in Informatics",
                 "period": "2016 to 2019",
-                "status": "Completed"
-            }
+                "status": "Completed",
+            },
         ],
-
-        "languages": {
-            "English": "B1",
-            "Spanish": "Native"
-        }
+        "languages": {"English": "B1", "Spanish": "Native"},
     },
-    "images": {
-        "profile_picture" : "profile.png"
-    }
+    "images": {"profile_picture": "profile.png"},
 }
